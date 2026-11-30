@@ -602,3 +602,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Obs.: na [17] apareceram AD19/AD20 duplicados (120254214388060247 / 120254214388070247) criados por fora.
 - 30/11 16h54: CPL real ativas [11] 6,66 (99 / R$659) · [08] 5,94 (16 / R$95) → 6,56; dia R$1.235 / 146 = R$8,46. Aquecimento [17] já R$687,55 hoje, [16] R$178.
 - 30/11 17h05: CPL novos ativas [11] 6,75 (100 / R$675) · [08] 6,00 (16 / R$96) → 6,65 (116 / R$771).
+
+## 30/11 — Carrinho: 4 campanhas (00–03) em montagem
+- Pedido: "Programa para começar hoje ás 21:00 as campanhas. Orçamento em cada uma R$1.000 por dia todas CBOs."
+- 00 Alcance Inscritos · 01 Vendas Inscritos · 02 Vendas Visitou Black (exc. inscritos) · 03 Vendas Todos Personalizados (exc. inscritos e visitou). CBO R$1.000/dia cada, 30/11 21:00 → 01/12 23:59, ativas com início agendado.
+- Criativos [CAR] AD02 Professores, AD03 Matrículas abertas, AD04 Metade do preço Claro/Escuro (4 por campanha). Link www.g7juridico.com.br, texto do usuário.
+- Checagem do evento Purchase no pixel antes de publicar ativo. Montagem delegada a subagente.
