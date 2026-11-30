@@ -616,3 +616,8 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Montagem delegada a subagente; publicação PAUSADA até o usuário pedir ativação.
 - 30/11 ~18h52: carrinho 2 publicado ATIVO, início 21:00 (conferido campanhas ACTIVE). 54 conjuntos × R$100 = R$5.400/dia (Claro+Escuro dobrou o previsto de R$2.700). Anúncios em revisão.
 - 30/11: usuário escolheu 'Opção 03' — baixar os 54 conjuntos das ABO 04/05/06 de R$100 para R$50 (total R$2.700/dia). Em execução (subagente).
+
+## 30/11 20:40 — Checagem pré-21h (carrinho 00–03)
+- Conjunto 00 (120254222559600247): os 4 anúncios saíram da revisão — effective_status ACTIVE.
+- Campanhas 00–03: ACTIVE, início 30/11 21:00, fim 01/12 23:59, R$1.000/dia cada. Sem problema.
+- Redução ABO 04–06 para R$50: subagente ainda montando rascunhos; parado esperando aprovação de permissão de ferramenta do usuário.
