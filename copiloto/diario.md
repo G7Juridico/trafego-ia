@@ -601,3 +601,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Conferido texto dos demais ativos de captação ([11]/[08]): nenhum cita ENAM. Artes não conferidas visualmente.
 - Obs.: na [17] apareceram AD19/AD20 duplicados (120254214388060247 / 120254214388070247) criados por fora.
 - 30/11 16h54: CPL real ativas [11] 6,66 (99 / R$659) · [08] 5,94 (16 / R$95) → 6,56; dia R$1.235 / 146 = R$8,46. Aquecimento [17] já R$687,55 hoje, [16] R$178.
+- 30/11 17h05: CPL novos ativas [11] 6,75 (100 / R$675) · [08] 6,00 (16 / R$96) → 6,65 (116 / R$771).
