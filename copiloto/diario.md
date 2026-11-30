@@ -579,3 +579,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - 27/11: AD18/19/20 publicados ATIVOS e agendados (conferido ao vivo). Conjuntos 120254146954150247 (29/11, R$100) e 120254146999970247 (30/11 até 20h, R$150). 6 artes com hashes distintos (sem duplicata). Anúncios em revisão. IDs em ids.md.
 - 28/11 16h: CPL real parcial hoje R$1.047 / 39 = R$26,84 (cpl-real-hoje-2026-11-28-16h.md). AD18/19/20 aprovados.
 - 28/11: checagem aquecimento [16]/[17] OK. Notas AD21-23 está R$150/dia (alterado 26/11 08:33 por membro da equipe no Gerenciador, de R$50). AD18/19/20 aprovados e agendados.
+- 30/11 08h33: CPL real parcial R$506 / 42 = R$12,05. AD19/AD20 rodando (Meta concentrando no AD20).
