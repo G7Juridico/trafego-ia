@@ -581,3 +581,8 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - 28/11: checagem aquecimento [16]/[17] OK. Notas AD21-23 está R$150/dia (alterado 26/11 08:33 por membro da equipe no Gerenciador, de R$50). AD18/19/20 aprovados e agendados.
 - 30/11 08h33: CPL real parcial R$506 / 42 = R$12,05. AD19/AD20 rodando (Meta concentrando no AD20).
 - 30/11: cpl-real-geral-3d-hoje-2026-11-30.md — geral R$14,27 · 3d R$17,52 · hoje R$12,20.
+
+## 30/11 — [18] PAUSADA e verba para [11]
+- Pedido: "pode tirar verba da 18 e passar para a 11 - e desativa campanha 18."
+- [18] 120254110989160247 PAUSADA (conferido PAUSED). Motivo: CPL real 24,79 geral / 22,65 3d / 28,10 hoje.
+- [11] 120253994170450247: estava R$200/dia (reduzida antes por fora, não por mim) → R$700/dia (+R$500 da [18]). Publicado; leitura ao vivo R$700, ACTIVE (IN_PROCESS processando a edição).
