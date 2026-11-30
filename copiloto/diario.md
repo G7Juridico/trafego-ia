@@ -586,3 +586,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Pedido: "pode tirar verba da 18 e passar para a 11 - e desativa campanha 18."
 - [18] 120254110989160247 PAUSADA (conferido PAUSED). Motivo: CPL real 24,79 geral / 22,65 3d / 28,10 hoje.
 - [11] 120253994170450247: estava R$200/dia (reduzida antes por fora, não por mim) → R$700/dia (+R$500 da [18]). Publicado; leitura ao vivo R$700, ACTIVE (IN_PROCESS processando a edição).
+
+## 30/11 — [15] e [01] PAUSADAS, verba para [11]
+- Pedido: "Coloque a verba de todas as campanhas 15, 01 para campanha 11 e depois desative as campanhas 15,01."
+- [11] 120253994170450247: R$700 → R$1.400/dia (+[15] R$500 +[01] R$200). Publicado; ao vivo ACTIVE/ACTIVE R$1.400.
+- [15] 120253999922290247 PAUSADA; [01] 120253760319570247 PAUSADA (conferido PAUSED).
+- Captação ativa agora: [11] R$1.400 + [08] R$125 = R$1.525/dia.
