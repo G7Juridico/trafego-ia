@@ -580,3 +580,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - 28/11 16h: CPL real parcial hoje R$1.047 / 39 = R$26,84 (cpl-real-hoje-2026-11-28-16h.md). AD18/19/20 aprovados.
 - 28/11: checagem aquecimento [16]/[17] OK. Notas AD21-23 está R$150/dia (alterado 26/11 08:33 por membro da equipe no Gerenciador, de R$50). AD18/19/20 aprovados e agendados.
 - 30/11 08h33: CPL real parcial R$506 / 42 = R$12,05. AD19/AD20 rodando (Meta concentrando no AD20).
+- 30/11: cpl-real-geral-3d-hoje-2026-11-30.md — geral R$14,27 · 3d R$17,52 · hoje R$12,20.
