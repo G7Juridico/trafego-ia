@@ -614,3 +614,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Pedido: "campanhas novas ABO 1 conjunto 1 anuncio" — alcance inscritos, vendas inscritos, vendas todos personalizados; "R$100 por conjuntos".
 - Criativos [CAR] AD05–AD09, AD11–AD14 (AD10 RF ENAM fora até confirmação). Texto/link de cada doc do Drive (padrão se faltar).
 - Montagem delegada a subagente; publicação PAUSADA até o usuário pedir ativação.
+- 30/11 ~18h52: carrinho 2 publicado ATIVO, início 21:00 (conferido campanhas ACTIVE). 54 conjuntos × R$100 = R$5.400/dia (Claro+Escuro dobrou o previsto de R$2.700). Anúncios em revisão.
