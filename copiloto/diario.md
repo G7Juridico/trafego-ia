@@ -600,3 +600,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Ativos encontrados (nome) e PAUSADOS, ambos na [11] conj. 120253994179060247: AD21 Chat Maratona ENAM Claro 120253994185450247 (PAUSED) e AD47 Nativo 6º ENAM 120253994184070247 (PAUSED, effective IN_PROCESS propagando).
 - Conferido texto dos demais ativos de captação ([11]/[08]): nenhum cita ENAM. Artes não conferidas visualmente.
 - Obs.: na [17] apareceram AD19/AD20 duplicados (120254214388060247 / 120254214388070247) criados por fora.
+- 30/11 16h54: CPL real ativas [11] 6,66 (99 / R$659) · [08] 5,94 (16 / R$95) → 6,56; dia R$1.235 / 146 = R$8,46. Aquecimento [17] já R$687,55 hoje, [16] R$178.
