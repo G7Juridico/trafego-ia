@@ -608,3 +608,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - 00 Alcance Inscritos · 01 Vendas Inscritos · 02 Vendas Visitou Black (exc. inscritos) · 03 Vendas Todos Personalizados (exc. inscritos e visitou). CBO R$1.000/dia cada, 30/11 21:00 → 01/12 23:59, ativas com início agendado.
 - Criativos [CAR] AD02 Professores, AD03 Matrículas abertas, AD04 Metade do preço Claro/Escuro (4 por campanha). Link www.g7juridico.com.br, texto do usuário.
 - Checagem do evento Purchase no pixel antes de publicar ativo. Montagem delegada a subagente.
+- 30/11 ~17h30: 4 campanhas carrinho publicadas ATIVAS com início 21:00 (conferido ao vivo). Pixel com Purchase diário (~900 desde 07/11). Conj. 00 e seus 4 anúncios ainda em revisão (IN_PROCESS); Meta removeu 'frequently_in' no 00 (otimização alcance). IDs em ids.md.
