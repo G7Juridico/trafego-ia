@@ -593,3 +593,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - [15] 120253999922290247 PAUSADA; [01] 120253760319570247 PAUSADA (conferido PAUSED).
 - Captação ativa agora: [11] R$1.400 + [08] R$125 = R$1.525/dia.
 - 30/11 10h18: CPL real ativas [11] 6,50 · [08] 7,49; dia R$711 / 68 = R$10,45.
+- 30/11 11h41: CPL real ativas [11] 6,59 (42 / R$277) · [08] 7,11 (9 / R$64); dia R$821 / 82 = R$10,01. [16] aparece com orçamento R$500/dia (antes R$100; alterado por fora).
