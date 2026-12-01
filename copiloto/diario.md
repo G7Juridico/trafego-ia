@@ -646,3 +646,11 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Texto: 45% e "até 02/12, às 23h59". Publicação ATIVA programada para 02/12 00:00, a pedido.
 - Em execução por subagente; inventário em scratchpad/car3.
 - Concluído (~17h50): [07] 120254245520870247 e [08] 120254245568720247 publicadas ATIVAS, início 02/12 00:00, fim 23:59. Conferido ao vivo: 22+22 conjuntos com orçamento total de R$50 e 44 anúncios PENDING_REVIEW. Sem erros. IDs em ids.md.
+
+## 01/12 ~20h15 — Frequência da [07] e nomes por dia
+- [07] Alcance: os 22 conjuntos agora têm frequência máxima de 10 impressões a cada 2 dias (antes 2 a cada 7). Publicado e conferido ao vivo.
+- Nomes (publicados, status mantido):
+  - " (50% TERÇA FEIRA)" acrescentado às campanhas 00–06 de 01/12.
+  - " (45% QUARTA FEIRA)" acrescentado às campanhas 07 e 08 de 02/12.
+- Observação: campanhas 01, 02, 03, 05 e 06 foram PAUSADAS às 20:11 pelo Gerenciador de Anúncios ("Power Editor"), não por mim. Continuam ativas a 00 e a 04 (alcance).
+- Muitos anúncios da 07/08 já foram aprovados pela Meta entre 19:55 e 20:00.
