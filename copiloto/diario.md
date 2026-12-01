@@ -645,3 +645,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Estrutura: [07] Alcance e [08] View Content (pixel CONTENT_VIEW), 22 conjuntos cada, com orçamento total de R$50 por conjunto (janela <24h). Total ≈ R$2.200.
 - Texto: 45% e "até 02/12, às 23h59". Publicação ATIVA programada para 02/12 00:00, a pedido.
 - Em execução por subagente; inventário em scratchpad/car3.
+- Concluído (~17h50): [07] 120254245520870247 e [08] 120254245568720247 publicadas ATIVAS, início 02/12 00:00, fim 23:59. Conferido ao vivo: 22+22 conjuntos com orçamento total de R$50 e 44 anúncios PENDING_REVIEW. Sem erros. IDs em ids.md.
