@@ -627,3 +627,11 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Publicado com atraso: 42 conjuntos às ~20:59 e 12 às ~21:01. Nos primeiros minutos, os 12 da campanha 04 (AD05–AD11) podem ter rodado com R$100.
 - Esses 12 rascunhos sumiram antes de publicar (provavelmente expiraram), então foram montados de novo e publicados à parte.
 - Total das 3 ABO: R$2.700/dia. Conta a partir das 21h ≈ R$8.200/dia (carrinho 00–03 R$4.000 + ABO R$2.700 + [11] R$1.400 + [08] R$125).
+
+## 01/12 ~16h10 — AD15 "Últimas horas" nas campanhas 00 e 04 (publicado ATIVO, a pedido)
+- Fonte: Drive 1VJHxmX5mOOZCo_wyE6TvSoDmGBBHSc1B (4:5 13IWEp6GgsnuGwXjE3C1VtO8MEdycJv2c; 9:16 1WAjnY8MZRV9ccsAuyO5fMmm7CYf05GtD).
+- Criativo 1706500221089136: 9:16 em stories/reels FB+IG, 4:5 nos demais. Texto, título, descrição, link e UTMs iguais aos do carrinho; Advantage+ todo OPT_OUT.
+- 00: anúncio 120254243441940247 no conjunto 120254222559600247 (CBO R$1.000, orçamento inalterado).
+- 04: conjunto novo 120254243443580247 "04 - Inscritos Black 26 - AD15 Últimas horas", com a mesma segmentação dos demais (Pixel Black 60D + lista RD, 25–65, BR, freq. 2/7d).
+  Orçamento TOTAL de R$50 (a Meta recusou orçamento diário em conjunto com menos de 24h); início 16:12, fim 23:59. Anúncio 120254243463130247.
+- Status lido no ar: ACTIVE / IN_PROCESS (em revisão).
