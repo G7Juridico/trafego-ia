@@ -635,3 +635,6 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - 04: conjunto novo 120254243443580247 "04 - Inscritos Black 26 - AD15 Últimas horas", com a mesma segmentação dos demais (Pixel Black 60D + lista RD, 25–65, BR, freq. 2/7d).
   Orçamento TOTAL de R$50 (a Meta recusou orçamento diário em conjunto com menos de 24h); início 16:12, fim 23:59. Anúncio 120254243463130247.
 - Status lido no ar: ACTIVE / IN_PROCESS (em revisão).
+
+## 01/12 16:53 — Checagem AD15
+- 00 (120254243441940247) e 04 (120254243463130247): aprovados, ACTIVE e já com impressões. Sem problema.
