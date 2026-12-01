@@ -638,3 +638,10 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 
 ## 01/12 16:53 — Checagem AD15
 - 00 (120254243441940247) e 04 (120254243463130247): aprovados, ACTIVE e já com impressões. Sem problema.
+
+## 01/12 ~17h20 — Pedido: campanhas 45% para 02/12 (00:00–23:59)
+- O usuário pediu: 1 campanha de Alcance e 1 de View Content, ambas ABO (1 conjunto por criativo), com R$50 por conjunto, para o público inscritos Black.
+- Criativos: AD15–AD26 45% (Drive, pasta 1xrh2eLKTNyvKG8tITloAB6cJaL3WSyxf), versões Claro/Escuro (AD18: Dourado/Escuro). AD24 RF ENAM fora → 22 criativos.
+- Estrutura: [07] Alcance e [08] View Content (pixel CONTENT_VIEW), 22 conjuntos cada, com orçamento total de R$50 por conjunto (janela <24h). Total ≈ R$2.200.
+- Texto: 45% e "até 02/12, às 23h59". Publicação ATIVA programada para 02/12 00:00, a pedido.
+- Em execução por subagente; inventário em scratchpad/car3.
