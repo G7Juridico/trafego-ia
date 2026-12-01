@@ -621,3 +621,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Conjunto 00 (120254222559600247): os 4 anúncios saíram da revisão — effective_status ACTIVE.
 - Campanhas 00–03: ACTIVE, início 30/11 21:00, fim 01/12 23:59, R$1.000/dia cada. Sem problema.
 - Redução ABO 04–06 para R$50: subagente ainda montando rascunhos; parado esperando aprovação de permissão de ferramenta do usuário.
+
+## 30/11 ~21:01 — ABO 04/05/06 baixadas para R$50/conjunto (Opção 03)
+- 54 conjuntos em R$50/dia, ACTIVE; início 30/11 21:00 e fim 01/12 23:59 inalterados. Conferido ao vivo (leitura dos 54).
+- Publicado com atraso: 42 conjuntos às ~20:59 e 12 às ~21:01. Nos primeiros minutos, os 12 da campanha 04 (AD05–AD11) podem ter rodado com R$100.
+- Esses 12 rascunhos sumiram antes de publicar (provavelmente expiraram), então foram montados de novo e publicados à parte.
+- Total das 3 ABO: R$2.700/dia. Conta a partir das 21h ≈ R$8.200/dia (carrinho 00–03 R$4.000 + ABO R$2.700 + [11] R$1.400 + [08] R$125).
