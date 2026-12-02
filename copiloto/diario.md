@@ -684,3 +684,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Configuração: destino WHATSAPP (número vinculado à página), otimização para conversas, público inscritos Black.
 - Vale a saudação padrão da página (a ferramenta não define mensagem pré-preenchida).
 - Em andamento: troca do texto das [09]/[10] para o texto oficial (aguardando aprovação de permissão do usuário).
+- Concluído: [09]/[10] com o texto oficial nos 28 anúncios (14 criativos v2, mesmas imagens). Orçamento e horário inalterados. Conferido ao vivo: 28/28 no criativo novo, ACTIVE/IN_PROCESS. Mapa em scratchpad/car4/copy_v2.tsv.
