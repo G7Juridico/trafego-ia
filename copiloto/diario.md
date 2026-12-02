@@ -690,3 +690,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Conferido: [07B] PAUSED (gasto R$18,99). [07] e [08] também já estavam PAUSED, por ação do usuário (gastos R$777 e R$883).
 - Ativa hoje: só a [07W] WhatsApp (gasto R$34,84 até agora, até 23:59).
 - Perguntado ao usuário se [09]/[10] de amanhã também devem ser pausadas (ficaria só a [11W]).
+- Pedido: "As campanha de amanhã (quinta e sexta) quero apenas de Whatsapp." → [09] 120254265628530247 e [10] 120254265682140247 PAUSADAS (pausa direta no ar, conferida). Fica só a [11W] 120254266055650247 ACTIVE, com R$700/dia (03–04/12).
