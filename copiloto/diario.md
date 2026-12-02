@@ -657,3 +657,14 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 
 ## 01/12 22:30 — Checagem de revisão [07]/[08]
 - Os 44 anúncios estão aprovados e ACTIVE, prontos para começar às 00:00. Sem problema.
+
+## 02/12 ~18h45 — Rodada 40% (03–04/12) em montagem
+- Pedido: "pode montar a próxima rodada com AD30 a AD36".
+- Estrutura igual à de 02/12:
+  - [09] Alcance e [10] View Content (pixel CONTENT_VIEW), ABO, público inscritos Black.
+  - 14 conjuntos por campanha (AD30–AD36, Claro e Escuro), R$50/dia cada. Total ≈ R$1.400/dia.
+  - Janela 03/12 00:00 → 04/12 23:59. Publicação ATIVA programada.
+- Frequência da [09]: 10 a cada 2 dias. Nome com "(40% QUINTA E SEXTA)".
+- Texto: 40% + 10% extra para alunos e ex-alunos, "até 04/12, às 23h59".
+- AD34 (RF ENAM) incluído a pedido. AD27–AD29 (45%, só 02/12) não incluídos.
+- Inventário em scratchpad/car4. Em execução por subagente.
