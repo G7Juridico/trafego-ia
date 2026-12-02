@@ -677,3 +677,10 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Concluído: [09] Alcance 120254265628530247 e [10] View Content 120254265682140247 publicadas ATIVAS, início 03/12 00:00, fim 04/12 23:59.
 - Conferido ao vivo: 14+14 conjuntos com R$50/dia; 28 anúncios em revisão. Sem erros. IDs em ids.md.
 - Em montagem: WhatsApp [07W] (45%, hoje) e [11] (40%, 03–04/12), aprovadas pelo usuário (atendimento confirmado hoje). Número da página: o vinculado em Página/WhatsApp.
+
+## 02/12 ~19h10 — Campanhas de WhatsApp publicadas ATIVAS (a pedido; atendimento confirmado)
+- [07W] 120254265778650247: 45%, 6 conjuntos com orçamento total de R$50 cada, até hoje 23:59. Anúncios já aprovados (ACTIVE).
+- [11W] 120254266055650247: 40% com o texto oficial, 14 conjuntos com R$50/dia, 03/12 00:00 → 04/12 23:59. Anúncios em revisão.
+- Configuração: destino WHATSAPP (número vinculado à página), otimização para conversas, público inscritos Black.
+- Vale a saudação padrão da página (a ferramenta não define mensagem pré-preenchida).
+- Em andamento: troca do texto das [09]/[10] para o texto oficial (aguardando aprovação de permissão do usuário).
