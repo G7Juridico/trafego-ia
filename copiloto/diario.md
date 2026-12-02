@@ -674,3 +674,6 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Cada conjunto tem orçamento total de R$50 e fim hoje 23:59; frequência 10/2d; público inscritos Black.
 - Conferido ao vivo: ACTIVE / IN_PROCESS (em revisão). IDs em scratchpad/car4/07b_objs.tsv.
 - Pedido novo do usuário: campanha de WhatsApp (45% hoje + 40% amanhã). Proposta enviada; aguardando confirmação do número, do atendimento e do orçamento.
+- Concluído: [09] Alcance 120254265628530247 e [10] View Content 120254265682140247 publicadas ATIVAS, início 03/12 00:00, fim 04/12 23:59.
+- Conferido ao vivo: 14+14 conjuntos com R$50/dia; 28 anúncios em revisão. Sem erros. IDs em ids.md.
+- Em montagem: WhatsApp [07W] (45%, hoje) e [11] (40%, 03–04/12), aprovadas pelo usuário (atendimento confirmado hoje). Número da página: o vinculado em Página/WhatsApp.
