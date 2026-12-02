@@ -685,3 +685,8 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Vale a saudação padrão da página (a ferramenta não define mensagem pré-preenchida).
 - Em andamento: troca do texto das [09]/[10] para o texto oficial (aguardando aprovação de permissão do usuário).
 - Concluído: [09]/[10] com o texto oficial nos 28 anúncios (14 criativos v2, mesmas imagens). Orçamento e horário inalterados. Conferido ao vivo: 28/28 no criativo novo, ACTIVE/IN_PROCESS. Mapa em scratchpad/car4/copy_v2.tsv.
+
+## 02/12 ~19h45 — Usuário pausou a [07B] ("vamos focar apenas Whatsapp")
+- Conferido: [07B] PAUSED (gasto R$18,99). [07] e [08] também já estavam PAUSED, por ação do usuário (gastos R$777 e R$883).
+- Ativa hoje: só a [07W] WhatsApp (gasto R$34,84 até agora, até 23:59).
+- Perguntado ao usuário se [09]/[10] de amanhã também devem ser pausadas (ficaria só a [11W]).
