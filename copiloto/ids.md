@@ -865,3 +865,28 @@ campaign_no	ad_code	variant	adset_id	ad_id	creative_id
 08	AD26	C	120254245593980247	120254245594280247	1184225620710437
 08	AD26	E	120254245594450247	120254245594770247	1108946962177587
 ```
+
+### [07B] Últimas horas 45% — 120254265621710247 (02/12 até 23:59)
+```
+type	name	id
+creative	[BLACK26] - [CAR] - [AD27] - Últimas Horas 45% Claro	1182605164726722
+creative	[BLACK26] - [CAR] - [AD27] - Últimas Horas 45% Escuro	2239544263312908
+creative	[BLACK26] - [CAR] - [AD28] - Ticket Acaba Hoje 45% Claro	1017088710830910
+creative	[BLACK26] - [CAR] - [AD28] - Ticket Acaba Hoje 45% Escuro	1880468596283589
+creative	[BLACK26] - [CAR] - [AD29] - Notícia Ação Relâmpago Dourado	29264599636539959
+creative	[BLACK26] - [CAR] - [AD29] - Notícia Ação Relâmpago Vermelho	1795351501572126
+campaign	[BLACK26] - [FASE04] - [CARRINHO] - [07B] - [ALCANCE] - [QUENTE] - ABO Inscritos Black 26 - Últimas horas 45% (45% QUARTA FEIRA)	120254265621710247
+adset	07B - Inscritos Black 26 - AD27 Últimas Horas 45% Claro	120254265622200247
+ad	[BLACK26] - [CAR] - [AD27] - Últimas Horas 45% Claro	120254265623310247
+adset	07B - Inscritos Black 26 - AD27 Últimas Horas 45% Escuro	120254265625910247
+ad	[BLACK26] - [CAR] - [AD27] - Últimas Horas 45% Escuro	120254265626940247
+adset	07B - Inscritos Black 26 - AD28 Ticket Acaba Hoje 45% Claro	120254265627960247
+ad	[BLACK26] - [CAR] - [AD28] - Ticket Acaba Hoje 45% Claro	120254265628580247
+adset	07B - Inscritos Black 26 - AD28 Ticket Acaba Hoje 45% Escuro	120254265630690247
+ad	[BLACK26] - [CAR] - [AD28] - Ticket Acaba Hoje 45% Escuro	120254265631490247
+adset	07B - Inscritos Black 26 - AD29 Notícia Ação Relâmpago Dourado	120254265633050247
+ad	[BLACK26] - [CAR] - [AD29] - Notícia Ação Relâmpago Dourado	120254265633220247
+adset	07B - Inscritos Black 26 - AD29 Notícia Ação Relâmpago Vermelho	120254265634040247
+ad	[BLACK26] - [CAR] - [AD29] - Notícia Ação Relâmpago Vermelho	120254265634540247
+# live check: campaign ACTIVE/ACTIVE; 6 adsets ACTIVE/IN_PROCESS lifetime R$50 end 2026-12-02T23:59-03:00; 6 ads ACTIVE/IN_PROCESS
+```

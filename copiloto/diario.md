@@ -668,3 +668,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Texto: 40% + 10% extra para alunos e ex-alunos, "até 04/12, às 23h59".
 - AD34 (RF ENAM) incluído a pedido. AD27–AD29 (45%, só 02/12) não incluídos.
 - Inventário em scratchpad/car4. Em execução por subagente.
+
+## 02/12 ~19h — [07B] Alcance "Últimas horas 45%" publicada ATIVA (a pedido)
+- Campanha 120254265621710247 com 6 conjuntos e 6 anúncios: AD27 C/E, AD28 C/E, AD29 Dourado/Vermelho.
+- Cada conjunto tem orçamento total de R$50 e fim hoje 23:59; frequência 10/2d; público inscritos Black.
+- Conferido ao vivo: ACTIVE / IN_PROCESS (em revisão). IDs em scratchpad/car4/07b_objs.tsv.
+- Pedido novo do usuário: campanha de WhatsApp (45% hoje + 40% amanhã). Proposta enviada; aguardando confirmação do número, do atendimento e do orçamento.
