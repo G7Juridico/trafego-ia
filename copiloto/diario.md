@@ -654,3 +654,6 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
   - " (45% QUARTA FEIRA)" acrescentado às campanhas 07 e 08 de 02/12.
 - Observação: campanhas 01, 02, 03, 05 e 06 foram PAUSADAS às 20:11 pelo Gerenciador de Anúncios ("Power Editor"), não por mim. Continuam ativas a 00 e a 04 (alcance).
 - Muitos anúncios da 07/08 já foram aprovados pela Meta entre 19:55 e 20:00.
+
+## 01/12 22:30 — Checagem de revisão [07]/[08]
+- Os 44 anúncios estão aprovados e ACTIVE, prontos para começar às 00:00. Sem problema.
