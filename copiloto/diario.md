@@ -702,3 +702,10 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Criativos: os 14 da [11W], reaproveitados (texto oficial 40% e botão de WhatsApp).
 - Conferido ao vivo: 14 conjuntos ACTIVE; 14 anúncios em PENDING_REVIEW. A Meta manteve location_types frequently_in/home/recent.
 - Total em WhatsApp em 03–04/12: [11W] R$700/dia + [12] R$1.400/dia = R$2.100/dia.
+
+## 03/12 — [10] reativada pelo usuário; nova [13] Vendas com atribuição de 1 dia após o clique (opção A aprovada)
+- Público criado: 120254276006210247 "[MORNO] - [ENGAJ] - [IG + FB] - Engajados 365D" (interação com o IG e com a página FB em 365 dias).
+- [13] em montagem: OUTCOME_SALES, otimização Purchase, atribuição só 1 dia após o clique.
+  - 3 conjuntos de R$300/dia (R$900/dia), até 04/12 23:59.
+  - Conjuntos: Inscritos | Todos personalizados (exc. inscritos) | Engajados 365D (exc. inscritos e personalizados).
+  - 14 anúncios por conjunto: criativos v2 de 40% com texto oficial, link para o site.
