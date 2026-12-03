@@ -709,3 +709,8 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
   - 3 conjuntos de R$300/dia (R$900/dia), até 04/12 23:59.
   - Conjuntos: Inscritos | Todos personalizados (exc. inscritos) | Engajados 365D (exc. inscritos e personalizados).
   - 14 anúncios por conjunto: criativos v2 de 40% com texto oficial, link para o site.
+- Concluído ~09h12: [13] 120254276073240247 publicada ATIVA. Conferido ao vivo:
+  - attribution_spec = 1 dia após o clique (CLICK_THROUGH 1d) nos 3 conjuntos.
+  - Conjuntos com R$300/dia até 04/12 23:59, otimizando para Purchase.
+  - Conjuntos: Inscritos 120254276085080247 | Personalizados 120254276108250247 | Engajados 120254276127930247.
+  - 42 anúncios em PENDING_REVIEW.
