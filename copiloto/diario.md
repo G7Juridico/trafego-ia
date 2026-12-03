@@ -726,3 +726,12 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
   - A publicação foi NEGADA pela checagem de permissão do Claude Code. Não contornei.
   - Aguardando o usuário aprovar a publicação ou publicar pelo Gerenciador. IDs em scratchpad/car4/13_add.tsv.
 - Publicados a pedido ("pode publicar os 12 anúncios do AD47 e AD48"): os 12 anúncios do AD47/AD48 na [13]. Conferido: ACTIVE/IN_PROCESS nos 3 conjuntos.
+
+## 03/12 — [13] AD38 a AD46 adicionados
+- Pedido: "pode subir os 30 anúncios na campanha 13".
+- Artes conferidas (4:5): todas citam 40% OFF e "até sexta-feira, 04/12".
+- 10 criativos PAC (9:16 em stories/reels, 4:5 fallback), texto oficial 40%, título "40% OFF em todos os cursos do G7 🩶", Saiba Mais, UTMs padrão, Advantage+ tudo OPT_OUT.
+  AD38 Escuro, AD39 Claro, AD41 Foto, AD42 Foto, AD43 Claro/Escuro, AD44 Claro/Escuro, AD45 Tweet Prazo, AD46 Tweet Ex-alunos.
+- 30 anúncios (10 × Inscritos/Personalizados/Engajados) criados como rascunho e publicados; leitura ao vivo: 30/30 ACTIVE, em revisão (IN_PROCESS).
+- Orçamento sem mudança (R$300/dia por conjunto, fim 04/12 23:59). Cada conjunto agora tem 30 anúncios.
+- IDs em ids.md.
