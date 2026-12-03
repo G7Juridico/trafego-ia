@@ -691,3 +691,7 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Ativa hoje: só a [07W] WhatsApp (gasto R$34,84 até agora, até 23:59).
 - Perguntado ao usuário se [09]/[10] de amanhã também devem ser pausadas (ficaria só a [11W]).
 - Pedido: "As campanha de amanhã (quinta e sexta) quero apenas de Whatsapp." → [09] 120254265628530247 e [10] 120254265682140247 PAUSADAS (pausa direta no ar, conferida). Fica só a [11W] 120254266055650247 ACTIVE, com R$700/dia (03–04/12).
+
+## 02/12 23:30 — Checagem de revisão das campanhas de 03/12
+- [11W] WhatsApp: os 14 anúncios estão aprovados (ACTIVE) e começam às 00:00.
+- [09] e [10] estão pausadas a pedido; a revisão delas não importa.
