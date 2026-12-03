@@ -719,3 +719,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Rodando: AD30–AD36 na [10] (14/14 ACTIVE) e na [13] (41 ACTIVE + 1 PENDING_REVIEW).
 - [11W] e [12W] WhatsApp foram PAUSADAS no Gerenciador às 08:57 (não por mim). Anúncios em CAMPAIGN_PAUSED.
 - AD27–AD29 (45%) rodaram só em 02/12. AD37–AD46 ainda não foram subidos (no Drive só achei AD37 e AD40).
+
+## 03/12 — Novos criativos na [13]
+- AD37 (Escuro, criativo 1739109500947681) e AD40 (Claro, criativo 970204625960817): 6 anúncios publicados nos 3 conjuntos. Conferido: ACTIVE/IN_PROCESS; orçamentos de R$300 inalterados.
+- AD47 (Claro/Escuro) e AD48 (Dourado/Vermelho): 4 criativos e 12 anúncios montados no RASCUNHO, sem erros.
+  - A publicação foi NEGADA pela checagem de permissão do Claude Code. Não contornei.
+  - Aguardando o usuário aprovar a publicação ou publicar pelo Gerenciador. IDs em scratchpad/car4/13_add.tsv.
