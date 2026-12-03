@@ -725,3 +725,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - AD47 (Claro/Escuro) e AD48 (Dourado/Vermelho): 4 criativos e 12 anúncios montados no RASCUNHO, sem erros.
   - A publicação foi NEGADA pela checagem de permissão do Claude Code. Não contornei.
   - Aguardando o usuário aprovar a publicação ou publicar pelo Gerenciador. IDs em scratchpad/car4/13_add.tsv.
+- Publicados a pedido ("pode publicar os 12 anúncios do AD47 e AD48"): os 12 anúncios do AD47/AD48 na [13]. Conferido: ACTIVE/IN_PROCESS nos 3 conjuntos.
