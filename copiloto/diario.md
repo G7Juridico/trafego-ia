@@ -695,3 +695,10 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 ## 02/12 23:30 — Checagem de revisão das campanhas de 03/12
 - [11W] WhatsApp: os 14 anúncios estão aprovados (ACTIVE) e começam às 00:00.
 - [09] e [10] estão pausadas a pedido; a revisão delas não importa.
+
+## 03/12 ~08h25 — [12] WhatsApp Todos Personalizados publicada ATIVA (a pedido)
+- Campanha 120254274779870247: 14 conjuntos com R$100/dia, até 04/12 23:59. Total R$1.400/dia.
+- Público: 176 públicos personalizados (alvo da antiga 06), exceto os 2 públicos de inscritos.
+- Criativos: os 14 da [11W], reaproveitados (texto oficial 40% e botão de WhatsApp).
+- Conferido ao vivo: 14 conjuntos ACTIVE; 14 anúncios em PENDING_REVIEW. A Meta manteve location_types frequently_in/home/recent.
+- Total em WhatsApp em 03–04/12: [11W] R$700/dia + [12] R$1.400/dia = R$2.100/dia.
