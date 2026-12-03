@@ -714,3 +714,8 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
   - Conjuntos com R$300/dia até 04/12 23:59, otimizando para Purchase.
   - Conjuntos: Inscritos 120254276085080247 | Personalizados 120254276108250247 | Engajados 120254276127930247.
   - 42 anúncios em PENDING_REVIEW.
+
+## 03/12 ~09h30 — "Todos rodando?" (lista AD27–AD46 do Notion)
+- Rodando: AD30–AD36 na [10] (14/14 ACTIVE) e na [13] (41 ACTIVE + 1 PENDING_REVIEW).
+- [11W] e [12W] WhatsApp foram PAUSADAS no Gerenciador às 08:57 (não por mim). Anúncios em CAMPAIGN_PAUSED.
+- AD27–AD29 (45%) rodaram só em 02/12. AD37–AD46 ainda não foram subidos (no Drive só achei AD37 e AD40).
