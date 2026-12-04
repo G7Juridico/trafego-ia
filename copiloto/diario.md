@@ -735,3 +735,11 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - 30 anúncios (10 × Inscritos/Personalizados/Engajados) criados como rascunho e publicados; leitura ao vivo: 30/30 ACTIVE, em revisão (IN_PROCESS).
 - Orçamento sem mudança (R$300/dia por conjunto, fim 04/12 23:59). Cada conjunto agora tem 30 anúncios.
 - IDs em ids.md.
+
+## 04/12 — [13] AD62 (claro/escuro), AD60, AD54, AD63 adicionados
+- Analisados AD51–AD63 (Notion). Sem erro de oferta/prazo. Alertas: AD53 e AD61 quase duplicados; AD57 com o mesmo texto do AD58.
+- Pedido: "pode subir os 5 na campanha 13" + texto novo enviado ("A Maior Black Friday da história do G7 está acabando. ⏳ ...", título "A Black do G7 está acabando", descrição "Garanta sua matrícula com o melhor corpo docente do país").
+- Vídeo AD63 Novelino subido (9:16 3273393669716837, 4:5 1655746149627933).
+- 5 criativos PAC com o texto novo; 1 criativo AD62 Claro com texto antigo ficou sem uso (1875868823455153).
+- 15 anúncios publicados; leitura ao vivo: 15/15 ACTIVE, em revisão. Orçamento sem mudança. Campanha 13 termina hoje 23:59.
+- Observação levada ao usuário: legenda diz "Restam poucos dias" no último dia.
