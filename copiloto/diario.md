@@ -783,3 +783,11 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - NADA publicado: tudo em rascunho, aguardando o "pode publicar".
 - Conjunto 120254302311420247 renomeado para "01 - [QUENTE] - Visitou página promo 60D (exc. inscritos)" para não levar "Black" na UTM.
 - PUBLICADAS ("pode publicar as duas"): campanhas 01 e 03. Leitura ao vivo: 27/27 anúncios IN_PROCESS (em análise), início programado 05/12 00:00.
+
+### 04/12 — Campanhas frias DEZ26 35% (04 Lookalike, 05 Interesses, 06 Advantage+, 07 Advantage+ CPA R$250)
+- Pedido: "crie uma campanha para lookalike / interesses / advantage + / advantage + com CPA R$250". Orçamento escolhido: R$100/dia cada (Recomendado).
+- 4 campanhas Vendas (Compra), CBO R$100/dia, 05/12 00:00 → 31/12 23:59, 1 conjunto cada, 8 anúncios cada (AD02, AD04, AD05–AD10) = 32 anúncios.
+- Excluem quentes (inscritos, visitou, listas RD, compradores 180D) para não competir com a [01].
+- [07] usa Limite de custo (COST_CAP) R$250 por compra.
+- Interesses copiados de conjuntos antigos (QUE26/CAD26/RMKT Interesse Concursos); Meta aceitou sem erro.
+- Tudo em RASCUNHO, nada publicado.
