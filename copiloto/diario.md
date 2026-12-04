@@ -782,3 +782,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Texto 35% do usuário com "matrícual" corrigido para "matrícula". Advantage+ criativo todo OPT_OUT. AD04 só existe em 9:16 (no feed o Meta corta).
 - NADA publicado: tudo em rascunho, aguardando o "pode publicar".
 - Conjunto 120254302311420247 renomeado para "01 - [QUENTE] - Visitou página promo 60D (exc. inscritos)" para não levar "Black" na UTM.
+- PUBLICADAS ("pode publicar as duas"): campanhas 01 e 03. Leitura ao vivo: 27/27 anúncios IN_PROCESS (em análise), início programado 05/12 00:00.
