@@ -1060,3 +1060,44 @@ ad	[AD63] - Vídeo Novelino - 13 Inscritos	120254300612680247	120254276085080247
 ad	[AD63] - Vídeo Novelino - 13 Personalizados	120254300614020247	120254276108250247
 ad	[AD63] - Vídeo Novelino - 13 Engajados	120254300615700247	120254276127930247
 ```
+
+#### [13] +AD51/52/53/55/56/57/58/59/61 (04/12) — 9 criativos (texto 'Black acabando'), 27 anúncios publicados (IN_PROCESS)
+```
+type	label	id	parent
+creative	[AD51] - Como se preparar	1187782857163884	-
+creative	[AD52] - A nova área do aluno	1875036590502978	-
+creative	[AD53] - Os autores	1176869531353678	-
+creative	[AD55] - Quem assina os manuais	1457344233223012	-
+creative	[AD56] - Qual o maior diferencial	1175045658408172	-
+creative	[AD57] - Nativo Área do Aluno	1099395053151169	-
+creative	[AD58] - Nativo Black Acabando	1687585792850865	-
+creative	[AD59] - Nativo Já Imaginou	1192453299836612	-
+creative	[AD61] - Nativo Livros da Estante	1625256036018648	-
+ad	[AD51] - Como se preparar - 13 Inscritos	120254300829320247	120254276085080247
+ad	[AD51] - Como se preparar - 13 Personalizados	120254300830370247	120254276108250247
+ad	[AD51] - Como se preparar - 13 Engajados	120254300831510247	120254276127930247
+ad	[AD52] - A nova área do aluno - 13 Inscritos	120254300833970247	120254276085080247
+ad	[AD52] - A nova área do aluno - 13 Personalizados	120254300836690247	120254276108250247
+ad	[AD52] - A nova área do aluno - 13 Engajados	120254300838730247	120254276127930247
+ad	[AD53] - Os autores - 13 Inscritos	120254300841770247	120254276085080247
+ad	[AD53] - Os autores - 13 Personalizados	120254300845950247	120254276108250247
+ad	[AD53] - Os autores - 13 Engajados	120254300850260247	120254276127930247
+ad	[AD55] - Quem assina os manuais - 13 Inscritos	120254300854170247	120254276085080247
+ad	[AD55] - Quem assina os manuais - 13 Personalizados	120254300857440247	120254276108250247
+ad	[AD55] - Quem assina os manuais - 13 Engajados	120254300861740247	120254276127930247
+ad	[AD56] - Qual o maior diferencial - 13 Inscritos	120254300865320247	120254276085080247
+ad	[AD56] - Qual o maior diferencial - 13 Personalizados	120254300868300247	120254276108250247
+ad	[AD56] - Qual o maior diferencial - 13 Engajados	120254300870860247	120254276127930247
+ad	[AD57] - Nativo Área do Aluno - 13 Inscritos	120254300873660247	120254276085080247
+ad	[AD57] - Nativo Área do Aluno - 13 Personalizados	120254300876560247	120254276108250247
+ad	[AD57] - Nativo Área do Aluno - 13 Engajados	120254300878090247	120254276127930247
+ad	[AD58] - Nativo Black Acabando - 13 Inscritos	120254300879310247	120254276085080247
+ad	[AD58] - Nativo Black Acabando - 13 Personalizados	120254300879960247	120254276108250247
+ad	[AD58] - Nativo Black Acabando - 13 Engajados	120254300881040247	120254276127930247
+ad	[AD59] - Nativo Já Imaginou - 13 Inscritos	120254300881790247	120254276085080247
+ad	[AD59] - Nativo Já Imaginou - 13 Personalizados	120254300882290247	120254276108250247
+ad	[AD59] - Nativo Já Imaginou - 13 Engajados	120254300883820247	120254276127930247
+ad	[AD61] - Nativo Livros da Estante - 13 Inscritos	120254300884660247	120254276085080247
+ad	[AD61] - Nativo Livros da Estante - 13 Personalizados	120254300885030247	120254276108250247
+ad	[AD61] - Nativo Livros da Estante - 13 Engajados	120254300885680247	120254276127930247
+```

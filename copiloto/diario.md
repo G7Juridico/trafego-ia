@@ -749,3 +749,7 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Verificado: todas as campanhas BLACK26 com criativos 40% terminam em 04/12 23:59 (-03): [09] (ACTIVE — reativada por alguém; eu tinha pausado a pedido), [10] ACTIVE, [13] ACTIVE, [11W]/[12W] PAUSED. Conjuntos de 09/10/13 também com end_time 04/12 23:59.
 - Demais BLACK26 pausadas/encerradas. Nenhuma campanha com 40% roda a partir de 05/12. Nenhuma campanha 35% existe ainda.
 - Nenhuma alteração feita.
+
+## 04/12 — [13] AD51, AD52, AD53, AD55, AD56, AD57, AD58, AD59, AD61 adicionados
+- Pedido: "pode subir tudo." 9:16 conferidos (artes distintas). 9 criativos PAC com o texto "Black acabando"; 27 anúncios publicados; leitura ao vivo 27/27 em revisão (IN_PROCESS).
+- Campanha 13 agora com ~59 anúncios por conjunto; termina hoje 23:59. Orçamento sem mudança.
