@@ -771,3 +771,5 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Orçamento: o Meta recusou orçamento diário em conjunto com menos de 24h (erro 1487793). Com aprovação do usuário, ficou orçamento total de R$50 por conjunto, término 04/12 23:59.
 - Campanha 10: 32 conjuntos e 32 anúncios publicados ("pode publicar a 10 assim que terminar"). Na leitura, 3 ACTIVE e 29 PENDING_REVIEW.
 - Campanha 09: em criação, em rascunho.
+- Campanha 10, na leitura seguinte: os 32 anúncios novos ACTIVE (aprovados).
+- Campanha 09: 32 conjuntos e 32 anúncios publicados ("pode publicar a 9 assim que terminar"). Publicação em andamento: nesta leitura só 2 aparecem, IN_PROCESS.
