@@ -764,3 +764,10 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Pedido: "sobe o 49 e 50 agora na campanha 13".
 - Artes do Drive conferidas: são diferentes e as duas são da Black. Os docs da redação usam o mesmo texto "acabando" dos AD51–AD63.
 - 2 criativos e 6 anúncios (3 conjuntos), publicados ACTIVE e em análise (IN_PROCESS). Param às 23:59 junto com a campanha.
+
+### 04/12 — Black 40% nas campanhas 10 e 09
+- Pedido: "Tudo que é arte nova, até 40% black, ou que vai até hoje... suba na campanha 13 e também na campanha 10 e na campanha 9." A 13 já tinha todos.
+- Estrutura escolhida pelo usuário: 1 conjunto por criativo (32 por campanha), copiando a configuração do conjunto AD30 Claro de cada campanha.
+- Orçamento: o Meta recusou orçamento diário em conjunto com menos de 24h (erro 1487793). Com aprovação do usuário, ficou orçamento total de R$50 por conjunto, término 04/12 23:59.
+- Campanha 10: 32 conjuntos e 32 anúncios publicados ("pode publicar a 10 assim que terminar"). Na leitura, 3 ACTIVE e 29 PENDING_REVIEW.
+- Campanha 09: em criação, em rascunho.
