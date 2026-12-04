@@ -773,3 +773,11 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Campanha 09: em criação, em rascunho.
 - Campanha 10, na leitura seguinte: os 32 anúncios novos ACTIVE (aprovados).
 - Campanha 09: 32 conjuntos e 32 anúncios publicados ("pode publicar a 9 assim que terminar"). Publicação em andamento: nesta leitura só 2 aparecem, IN_PROCESS.
+
+### 04/12 — Campanhas DEZ26 35% (01 Vendas e 03 View Content) criadas em rascunho
+- Pedido: "cria a campanha 1 e 3" (proposta: 01 Quente R$300/dia, 03 View Content R$70/dia; a 02 Alunos não foi pedida).
+- 01: Vendas (Compra, pixel), CBO R$300/dia, 3 conjuntos copiando os de Vendas do Carrinho (Inscritos; Visitou Black exc. inscritos; 176 personalizados exc.), 8 criativos (AD02, AD04, AD05–AD10) = 24 anúncios.
+- 03: Vendas otimizando View Content, CBO R$70/dia, conjunto Inscritos (modelo da [10]), AD07/AD08/AD09 = 3 anúncios.
+- Período 05/12 00:00 → 31/12 23:59. Nomes sem "Black" visível ao público; o nome do conjunto "Visitou página Black 60D" vai na UTM (utm_medium).
+- Texto 35% do usuário com "matrícual" corrigido para "matrícula". Advantage+ criativo todo OPT_OUT. AD04 só existe em 9:16 (no feed o Meta corta).
+- NADA publicado: tudo em rascunho, aguardando o "pode publicar".
