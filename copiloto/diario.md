@@ -791,3 +791,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - [07] usa Limite de custo (COST_CAP) R$250 por compra.
 - Interesses copiados de conjuntos antigos (QUE26/CAD26/RMKT Interesse Concursos); Meta aceitou sem erro.
 - Tudo em RASCUNHO, nada publicado.
+- PUBLICADAS ("pode publicar as 4"): 04, 06 e 07 publicaram de primeira, com 8/8 anúncios IN_PROCESS (em análise) cada.
+- A 05 Interesses foi rejeitada: o conjunto deu o erro 1870211 ("opções de segmentação detalhada descontinuadas") e os anúncios ficaram CANCELED_DEPENDENCY. Uma nova tentativa deu o mesmo erro.
+- Correção na 05: tirei os interesses antigos (PCI Concursos, CERS, Promotor de justiça, Procurador-Geral, Dir. administrativo, Dir. processual civil, gran cursos) e as escolas Damásio, LFG e Gran.
+- A segmentação da 05 ficou só com as opções que hoje funcionam nos conjuntos 2026 (QUE26/CAD26): formação em Direito; escola Estratégia; empregadores Concurso Público e Escritório de Advocacia; cargos Juiz federal, Lawyer e Advogado(a) sócio(a).
+- A 05 foi republicada (conjunto + 8 anúncios). Leitura ao vivo: 8/8 IN_PROCESS.
+- Situação: as 4 campanhas frias estão publicadas, em análise, com início às 05/12 00:00.
