@@ -753,3 +753,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 ## 04/12 — [13] AD51, AD52, AD53, AD55, AD56, AD57, AD58, AD59, AD61 adicionados
 - Pedido: "pode subir tudo." 9:16 conferidos (artes distintas). 9 criativos PAC com o texto "Black acabando"; 27 anúncios publicados; leitura ao vivo 27/27 em revisão (IN_PROCESS).
 - Campanha 13 agora com ~59 anúncios por conjunto; termina hoje 23:59. Orçamento sem mudança.
+
+### 04/12 — Regra de virada (confirmada pelo usuário)
+- 40% (Black) vai até 04/12 23:59. Tudo que fala de Black para às 23:59.
+- A partir de 05/12 00:00: 35% de desconto, "oferta especial de 10 anos do G7", até o fim de dezembro. NADA pode mencionar "Black" (arte, legenda, título, descrição ou nome de campanha visível).
+- Checagem: as campanhas ativas com Black (13, 10, 09) terminam em 04/12 23:59. A 07W e dois posts antigos de 2025 constam como ACTIVE, mas a data de término já passou, então não entregam.
+- AD49/AD50 (Black) nunca subiram. DEZ26 [VEN] AD02–AD11 (35%) ainda não subiram.
