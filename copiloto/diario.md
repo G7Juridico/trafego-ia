@@ -759,3 +759,8 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - A partir de 05/12 00:00: 35% de desconto, "oferta especial de 10 anos do G7", até o fim de dezembro. NADA pode mencionar "Black" (arte, legenda, título, descrição ou nome de campanha visível).
 - Checagem: as campanhas ativas com Black (13, 10, 09) terminam em 04/12 23:59. A 07W e dois posts antigos de 2025 constam como ACTIVE, mas a data de término já passou, então não entregam.
 - AD49/AD50 (Black) nunca subiram. DEZ26 [VEN] AD02–AD11 (35%) ainda não subiram.
+
+### 04/12 — AD49 e AD50 na campanha 13
+- Pedido: "sobe o 49 e 50 agora na campanha 13".
+- Artes do Drive conferidas: são diferentes e as duas são da Black. Os docs da redação usam o mesmo texto "acabando" dos AD51–AD63.
+- 2 criativos e 6 anúncios (3 conjuntos), publicados ACTIVE e em análise (IN_PROCESS). Param às 23:59 junto com a campanha.

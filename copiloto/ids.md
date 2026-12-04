@@ -1101,3 +1101,11 @@ ad	[AD61] - Nativo Livros da Estante - 13 Inscritos	120254300884660247	120254276
 ad	[AD61] - Nativo Livros da Estante - 13 Personalizados	120254300885030247	120254276108250247
 ad	[AD61] - Nativo Livros da Estante - 13 Engajados	120254300885680247	120254276127930247
 ```
+
+#### [13] +AD49/AD50 (04/12)
+Criativos (PAC 9:16 stories/reels + 4:5 fallback, texto "acabando", link www.g7juridico.com.br, A+ OPT_OUT):
+- AD49 A Maior Black: 1559791432649486
+- AD50 Já imaginou (escuro): 2605671113273528
+Anúncios:
+- AD49 Inscritos 120254301392050247 | Personalizados 120254301393720247 | Engajados 120254301394040247
+- AD50 Inscritos 120254301394560247 | Personalizados 120254301395980247 | Engajados 120254301396570247
