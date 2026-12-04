@@ -743,3 +743,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - 5 criativos PAC com o texto novo; 1 criativo AD62 Claro com texto antigo ficou sem uso (1875868823455153).
 - 15 anúncios publicados; leitura ao vivo: 15/15 ACTIVE, em revisão. Orçamento sem mudança. Campanha 13 termina hoje 23:59.
 - Observação levada ao usuário: legenda diz "Restam poucos dias" no último dia.
+
+## 04/12 — Regra 40% até 23:59 / 35% a partir de 05/12 até 31/12
+- Pedido: "Tudo que é 40% - é até 23:59 e 35% a partir de amanhã até final de dezembro - garanta que todos os criativos sigam essas regras."
+- Verificado: todas as campanhas BLACK26 com criativos 40% terminam em 04/12 23:59 (-03): [09] (ACTIVE — reativada por alguém; eu tinha pausado a pedido), [10] ACTIVE, [13] ACTIVE, [11W]/[12W] PAUSED. Conjuntos de 09/10/13 também com end_time 04/12 23:59.
+- Demais BLACK26 pausadas/encerradas. Nenhuma campanha com 40% roda a partir de 05/12. Nenhuma campanha 35% existe ainda.
+- Nenhuma alteração feita.
