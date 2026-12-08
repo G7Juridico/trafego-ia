@@ -807,3 +807,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Revisão das artes no Drive: nenhuma cita "Black" nem outro desconto; preços batem com 35%. Docs AD12–AD23 têm "matrícual" → usado "matrícula". AD22/AD23: usada a versão Claro.
 - Nada publicado.
 - 13 criativos e 41 anúncios criados em RASCUNHO, sem erros (08-rd 12, 08-base 12, 02-alu 5, 09-lal 12). Aguardando "pode publicar".
+- PUBLICADAS ("pode publicar as 3"): [08], [02] e [09]. Na leitura ao vivo, 41/41 anúncios estão IN_PROCESS (em análise): [08] 24, [02] 5, [09] 12. Começam ao serem aprovados e vão até 31/12 23:59. Gasto diário total passa a ~R$1.220.
