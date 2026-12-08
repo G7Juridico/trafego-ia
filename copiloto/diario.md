@@ -806,3 +806,4 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - [09] Frio Semelhante 1% Clientes, CBO R$100/dia: Advantage+ público LIGADO (o semelhante vira sugestão; exclusões continuam fixas). Anúncios AD12–AD23.
 - Revisão das artes no Drive: nenhuma cita "Black" nem outro desconto; preços batem com 35%. Docs AD12–AD23 têm "matrícual" → usado "matrícula". AD22/AD23: usada a versão Claro.
 - Nada publicado.
+- 13 criativos e 41 anúncios criados em RASCUNHO, sem erros (08-rd 12, 08-base 12, 02-alu 5, 09-lal 12). Aguardando "pode publicar".
