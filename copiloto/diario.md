@@ -797,3 +797,12 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - A segmentação da 05 ficou só com as opções que hoje funcionam nos conjuntos 2026 (QUE26/CAD26): formação em Direito; escola Estratégia; empregadores Concurso Público e Escritório de Advocacia; cargos Juiz federal, Lawyer e Advogado(a) sócio(a).
 - A 05 foi republicada (conjunto + 8 anúncios). Leitura ao vivo: 8/8 IN_PROCESS.
 - Situação: as 4 campanhas frias estão publicadas, em análise, com início às 05/12 00:00.
+
+### 08/12 — Novas campanhas DEZ26 35% com criativos novos (AD01, AD12–AD23) — em RASCUNHO
+- Pedido: "Temos novos criativos para ativar e também no print os melhores públicos que tivemos na black 2026, quente e frio. Me traga a estrutura..." → estrutura aprovada ("Sim, monta as 3").
+- Contexto de 05–08/12: [01] Quente 16 compras (R$64/compra); [06] 2 compras; [04], [05] e [07] sem compra (~R$1.090 juntas).
+- [08] Quente Novos Criativos, CBO R$200/dia: conj. Listas RD (Engajados, Leads 2026, Anteriores, ENAM, Carrinho) + conj. Base de Leads + Clicou WhatsApp. Excluem inscritos (já na [01]), Clientes, Alunos Plataforma, Compradores 180D. Anúncios AD12–AD23.
+- [02] Alunos e ex-alunos, CBO R$50/dia: Lista Clientes + Alunos Plataforma (exc. compradores 180D). Anúncios AD01 + AD19–AD22.
+- [09] Frio Semelhante 1% Clientes, CBO R$100/dia: Advantage+ público LIGADO (o semelhante vira sugestão; exclusões continuam fixas). Anúncios AD12–AD23.
+- Revisão das artes no Drive: nenhuma cita "Black" nem outro desconto; preços batem com 35%. Docs AD12–AD23 têm "matrícual" → usado "matrícula". AD22/AD23: usada a versão Claro.
+- Nada publicado.
