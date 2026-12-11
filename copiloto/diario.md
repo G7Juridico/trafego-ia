@@ -808,3 +808,9 @@ Todos: VALUE, Purchase pixel 1250040671830251, attribution_spec 7d clique + 1d v
 - Nada publicado.
 - 13 criativos e 41 anúncios criados em RASCUNHO, sem erros (08-rd 12, 08-base 12, 02-alu 5, 09-lal 12). Aguardando "pode publicar".
 - PUBLICADAS ("pode publicar as 3"): [08], [02] e [09]. Na leitura ao vivo, 41/41 anúncios estão IN_PROCESS (em análise): [08] 24, [02] 5, [09] 12. Começam ao serem aprovados e vão até 31/12 23:59. Gasto diário total passa a ~R$1.220.
+
+### 11/12 — Desempenho 05–10/12 por janela e AD24–AD30 na [08]
+- Leitura 05–10/12: gasto R$5.108; compras pixel janela padrão 52, 7d clique 15, **1d clique 2** ([01] 1, [07] 1). [01]: 26 de 38 compras por visualização. Supabase: 96 vendas aprovadas, 0 com utm_source=MetaAds.
+- Sugestões (não executadas): pausar [04] e [09] (0 compras, ~R$770); segurar AD31–AD33 ("Últimos dias") até ~20/12; teste de UTM prioritário.
+- Pedido: "pode montar o AD24–AD30 na 08". Artes conferidas (sem "Black", Por = 65% do De); docs com "matrícual" → "matrícula".
+- 7 criativos e 14 anúncios em RASCUNHO nos 2 conjuntos da [08]. Aguardando "pode publicar".
